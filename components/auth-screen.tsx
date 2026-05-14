@@ -50,9 +50,10 @@ export function AuthScreen({ onLoginSuccess }: AuthScreenProps) {
     setIsLoading(true)
 
     try {
+      const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000'
       const endpoint = isLogin
-        ? 'http://localhost:3000/api/auth/login'
-        : 'http://localhost:3000/api/auth/register'
+        ? `${API_BASE_URL}/api/auth/login`
+        : `${API_BASE_URL}/api/auth/register`
 
       const res = await fetch(endpoint, {
         method: 'POST',
