@@ -22,7 +22,7 @@ export function TechnicalSidebar({ refreshTrigger = 0 }: { refreshTrigger?: numb
         if (!token) return
 
         setIsLoading(true)
-        const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000'
+        const API_BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000').replace(/\/+$/, '')
         const res = await fetch(`${API_BASE_URL}/api/history`, {
           headers: {
             'Authorization': `Bearer ${token}`

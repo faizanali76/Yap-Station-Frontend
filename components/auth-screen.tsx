@@ -50,7 +50,7 @@ export function AuthScreen({ onLoginSuccess }: AuthScreenProps) {
     setIsLoading(true)
 
     try {
-      const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000'
+      const API_BASE_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000').replace(/\/+$/, '')
       const endpoint = isLogin
         ? `${API_BASE_URL}/api/auth/login`
         : `${API_BASE_URL}/api/auth/register`
