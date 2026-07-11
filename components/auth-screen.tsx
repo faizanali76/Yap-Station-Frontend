@@ -209,20 +209,6 @@ export function AuthScreen({ onLoginSuccess }: AuthScreenProps) {
                 )}
               </div>
 
-              {/* Config strip — mirrors InputSection's MODE / TONE style */}
-              <div className="space-y-4 py-6 border-t border-b border-gray-200">
-                <div className="space-y-1">
-                  <div className="text-xs uppercase tracking-wider text-gray-600">MODE</div>
-                  <div className="text-sm text-gray-800">
-                    {isLogin ? 'CREDENTIAL_VERIFICATION' : 'OPERATOR_ONBOARDING'}
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  <div className="text-xs uppercase tracking-wider text-gray-600">PROTOCOL</div>
-                  <div className="text-sm text-gray-800">JWT_BEARER_TOKEN</div>
-                </div>
-              </div>
-
               {/* Submit */}
               <div className="flex justify-end">
                 <button
@@ -254,7 +240,7 @@ export function AuthScreen({ onLoginSuccess }: AuthScreenProps) {
       <div className="w-80 bg-black text-white flex flex-col py-8 px-6 font-mono text-xs shrink-0">
         {/* Header */}
         <div className="flex justify-between items-center mb-12 pb-6 border-b border-gray-700">
-          <div className="text-gray-400 tracking-wider">AUTH_LOG_001</div>
+          <div className="text-gray-400 tracking-wider">AUTH_LOG</div>
           <div className="text-gray-600">✕</div>
         </div>
 
@@ -264,34 +250,6 @@ export function AuthScreen({ onLoginSuccess }: AuthScreenProps) {
             <div>Awaiting operator credentials.</div>
             <div>Grid is locked.</div>
           </div>
-        </div>
-
-        {/* Status fields */}
-        <div className="mb-12 pb-8 border-b border-gray-700 space-y-6">
-          <div>
-            <div className="text-gray-500 mb-2">STATUS</div>
-            <div className="text-white font-bold">
-              {isLoading ? 'AUTHENTICATING' : 'AWAITING_INPUT'}
-            </div>
-          </div>
-          <div>
-            <div className="text-gray-500 mb-2">SECURITY</div>
-            <div className="text-white font-bold">BCRYPT_256</div>
-          </div>
-          <div>
-            <div className="text-gray-500 mb-2">SESSION</div>
-            <div className="flex gap-2 flex-wrap">
-              <span className="border border-white px-2 py-1 text-gray-300">JWT</span>
-              <span className="border border-white px-2 py-1 text-gray-300">SUPABASE</span>
-              <span className="border border-white px-2 py-1 text-gray-300">SECURE</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Location */}
-        <div className="space-y-2">
-          <div className="text-gray-500 mb-2">LOCATION</div>
-          <div className="text-white font-bold">SILICON_VALLEY_CLOUD</div>
         </div>
       </div>
     </div>

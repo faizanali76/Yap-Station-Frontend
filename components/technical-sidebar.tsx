@@ -46,16 +46,8 @@ export function TechnicalSidebar({ refreshTrigger = 0 }: { refreshTrigger?: numb
     <div className="w-80 bg-black text-white flex flex-col py-8 px-6 font-mono text-xs overflow-y-auto h-[100dvh] shrink-0 custom-scrollbar border-l border-gray-800 sticky top-0">
       {/* Header */}
       <div className="flex justify-between items-center mb-8 pb-6 border-b border-gray-700 shrink-0">
-        <div className="text-gray-400 tracking-wider">HISTORY_LOG_001</div>
+        <div className="text-gray-400 tracking-wider">HISTORY_LOG</div>
         <button className="text-gray-400 hover:text-white transition-colors">✕</button>
-      </div>
-
-      {/* Status */}
-      <div className="mb-8 pb-6 border-b border-gray-700 shrink-0">
-        <div className="text-gray-500 mb-2">DATABASE_STATUS</div>
-        <div className="text-white font-bold">
-          {isLoading ? 'SYNCING...' : 'ONLINE'}
-        </div>
       </div>
 
       {/* History List */}
@@ -95,12 +87,6 @@ export function TechnicalSidebar({ refreshTrigger = 0 }: { refreshTrigger?: numb
         )}
       </div>
       
-      {/* Footer info */}
-      <div className="mt-8 pt-6 border-t border-gray-700 shrink-0">
-        <div className="text-gray-500 mb-2">LOCATION</div>
-        <div className="text-white font-bold">SILICON_VALLEY_CLOUD</div>
-      </div>
-
       {/* Modal Popup for Selected Post */}
       {selectedPost && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 md:p-8">

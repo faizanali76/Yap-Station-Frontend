@@ -33,21 +33,7 @@ export function InputSection({
         />
       </div>
 
-      {/* Configuration Section */}
-      <div className="space-y-4 py-6 border-t border-b border-gray-200">
-        <div className="space-y-2">
-          <div className="text-xs uppercase tracking-wider text-gray-600">
-            MODE
-          </div>
-          <div className="text-sm text-gray-800">AGGRESSIVE SYNERGY</div>
-        </div>
-        <div className="space-y-2">
-          <div className="text-xs uppercase tracking-wider text-gray-600">
-            TONE
-          </div>
-          <div className="text-sm text-gray-800">SELF-CONGRATULATORY</div>
-        </div>
-      </div>
+
 
       {/* Submit Button */}
       <div className="flex justify-end">
